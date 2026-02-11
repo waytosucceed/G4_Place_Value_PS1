@@ -1,0 +1,188 @@
+{
+  "heading": "G4_Place Value Blocks And Placing Commas",
+  "topics": [
+    {
+      "heading": "Place Value Blocks And Placing Commas",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Jack finds a number represented as 678. Which place value blocks represent this number?"],
+    "options": [
+      { "image": "./assests/images/option/1.png" },
+      { "image": "./assests/images/option/2.png" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["Jack discovers a puzzle where the number 573 is represented with blocks. Which one is it?"],
+    "options": [
+      { "image": "./assests/images/option/3.png" },
+      { "image": "./assests/images/option/4.png" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["A magical door displays the number 1404 using blocks. Can you identify it?"],
+    "options": [
+      { "image": "./assests/images/option/5.png" },
+      { "image": "./assests/images/option/6.png" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["Jack finds a puzzle, and he needs to identify which number it represents."],
+    "options": [
+      { "text": "3543" },
+      { "text": "3545" },
+      { "text": "3544" },
+      { "text": "3454" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 5,
+    "question": ["The Crystal Gate displays a number using blocks. What number should Jack enter?"],
+    "options": [
+      { "text": "2594" },
+      { "text": "2694" },
+      { "text": "2585" },
+      { "text": "2595" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/8.png"
+  },
+  {
+    "questionNo": 6,
+    "question": ["As Jack ventures deeper, he comes across a model. He claims that the model represents 4662. Is he correct?"],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/9.png"
+  },
+  {
+    "questionNo": 7,
+    "question": ["Jack says that the model represents 3744. Is he correct?"],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/10.png"
+  },
+  {
+    "questionNo": 8,
+    "question": ["Jack finds a stone tablet with a number built using blocks. Jack says that the model represents 367. Is he correct?"],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/11.png"
+  },
+  {
+    "questionNo": 9,
+    "question": ["Jack finds an ancient scroll with the number 457,361 written on it. <br>He believes that the digit 5 has a place value of 5 ten thousands.<br> Is his statement true or false?"],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": ["Jack sees a stone tablet with the number 76,426. <br>He believes that the digit 7 has a place value of 7 thousands.<br> Is his statement true or false?"],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["Jack finds a puzzle with the number 7,836,450. What is the place value of the digit 8?"],
+    "options": [
+      { "text": "8 ten thousands" },
+      { "text": "8 tens" },
+      { "text": "8 thousands" },
+      { "text": "8 hundred thousands" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": ["Jack finds a riddle that asks him to place commas in the number 456789 correctly. Which is the correct way?"],
+    "options": [
+      { "text": "4567,89" },
+      { "text": "4,56,789" },
+      { "text": "45,678,9" },
+      { "text": "456,789" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": ["A magical door will open only if Jack enters the number with commas correctly. How should he write 98765?"],
+    "options": [
+      { "text": "9,8765" },
+      { "text": "98,765" },
+      { "text": "987,65" },
+      { "text": "9,87,65" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["The jungle spirits challenge Jack with a number riddle: “What is the place value of the digit 8 in the number 768,421?"],
+    "options": [
+      { "text": "800" },
+      { "text": "8,000" },
+      { "text": "80,000" },
+      { "text": "800,000" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": ["The magical vines show the number 789,436. \"What is the place value of the digit 8 in this number?\""],
+    "options": [
+      { "text": "800" },
+      { "text": "8,000" },
+      { "text": "80,000" },
+      { "text": "800,000" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": ["Jack writes down the number 6,308 in his journal.<br>Which option correctly writes this number in words?"],
+    "options": [
+      { "text": "Six thousand three hundred eight" },
+      { "text": "Six thousand thirty-eight" },
+      { "text": "Six thousand three hundred and eight" },
+      { "text": "Sixty-three thousand eight" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": ["A treasure chest shows the number 45,070.<br>How should this number be written in words?"],
+    "options": [
+      { "text": "Forty-five thousand seventy" },
+      { "text": "Forty-five thousand seven" },
+      { "text": "Forty-five thousand and seventy" },
+      { "text": "Four thousand five hundred seventy" }
+    ],
+    "answer": 0
+  }
+]
+
+
+    }
+  ]
+}
